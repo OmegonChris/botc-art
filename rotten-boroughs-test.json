@@ -1,0 +1,51 @@
+[
+  {
+    "id": "_meta",
+    "name": "Rotten Boroughs 1.0",
+    "author": "Chris",
+    "logo": "https://raw.githubusercontent.com/OmegonChris/botc-art/main/rotten-boroughs-with-name.png",
+    "background": "https://raw.githubusercontent.com/OmegonChris/botc-art/main/background.jpg",
+    "hideTitle": true,
+    "bootlegger": [
+      "From day 2, the ST has the Voudon ability, but can't vote.",
+      "If the Boffin gives the Demon the Village Idiot ability, the Demon counts as a Village Idiot in play & might be the drunk one. This doesn't affect their Demon ability."
+    ]
+  },
+  "noble",
+  "shugenja",
+  "highpriestess",
+  "villageidiot",
+  "towncrier",
+  "oracle",
+  "monk",
+  "savant",
+  "huntsman",
+  "professor",
+  "farmer",
+  "sage",
+  "mayor",
+  "recluse",
+  "plaguedoctor",
+  "barber",
+  "politician",
+  "damsel",
+  "spy",
+  "xaan",
+  "marionette",
+  "boomdandy",
+  "boffin",
+  "alhadikhia",
+  "thief",
+  "bureaucrat",
+  "judge",
+  "bonecollector",
+  "scapegoat",
+  "bootlegger",
+  {
+    "id": "voudonloric",
+    "name": "Voudon",
+    "team": "loric",
+    "ability": "Only you & the dead can vote. They don't need a vote token to do so. A 50% majority isn't required.",
+    "image": "https://release.botc.app/resources/characters/bmr/voudon.webp"
+  }
+]
